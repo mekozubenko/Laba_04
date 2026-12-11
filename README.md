@@ -10,7 +10,7 @@
 ## Установка и запуск
 
 ```bash
-python -m pip install -e 
+python -m pip install -e .
 python -m pytest -v
 ```
 
