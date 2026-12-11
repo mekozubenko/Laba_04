@@ -4,8 +4,8 @@ import csv
 from pathlib import Path
 
 from report import generate_report
-from src.algorithms.sorting import merge_sort, insertion_sort
-from src.algorithms.generators import generate_sorted, generate_duplicates, generate_nearly_sorted, generate_random, generate_reversed
+from algorithms.sorting import merge_sort, insertion_sort
+from algorithms.generators import generate_sorted, generate_duplicates, generate_nearly_sorted, generate_random, generate_reversed
 
 def measure_time(func, data, repeats=5):
     times = []
